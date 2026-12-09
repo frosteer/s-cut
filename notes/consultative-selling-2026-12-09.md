@@ -106,3 +106,25 @@ the speaker says because he focus on consultative selling, his appointment is no
 
 everyone has their own signature skill, but a true master never relies on just one.
 
+Note:
+
+door to door - can do retirement planning
+natural market - 把你理清财务, are you underinsured/overpaid?
+referral 
+social media
+cold calling
+etc
+
+When client ask:
+What do you do?
+How do you introduce yourself?
+Positioning yourself
+
+First impression creates your position in the client's mind.
+
+5 positioning is important
+- You are not just selling a product, you are sellling your value
+- Peeople decide whether to listen before they decide whether to buy
+- your positioning determines the quality of your conversation
+- differentiate yourself from other agents
+
