@@ -151,3 +151,14 @@ Formula to introduce myself
 _Slide transcription: 如何定位和介绍自己 — Formula_
 别人称呼你的名字 + 公司 + 你帮顾客解决什么问题 + 专业称呼
 
+![Self-introduction exercise slide](images/self-intro-exercise.jpg)
+
+_Slide transcription: 如何定位和介绍自己 — 练习 Exercise_
+名字 Name + 公司 Company + 你帮顾客解决什么问题 Problem Solved + 专业称呼 Professional Title
+
+课堂练习 — 请根据以上四个部分，写出你的自我介绍：
+1. 名字：
+2. 公司：
+3. 你帮顾客解决什么问题：
+4. 专业称呼：
+
