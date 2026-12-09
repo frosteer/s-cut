@@ -215,3 +215,5 @@ Score each objective: 1 = Needs improvement · 2 = Average · 3 = Good · 4 = Ex
 
 Total Score: __ / 20
 
+所以很多人都叫我是家族传承对话师的。所以今天呢，其实 Mickey， 我要约你的目的是什么呢？我约你的目的呢，是想要帮你做这一个 financial 的 health check。但是因为我们做这个 financial health check 是关于你自己本身很私人的一些问题，所以呢，我想要得到你的同意。OK，so Mickey， 我不晓得我能不能跟你做这样子的一个 agreement？ 当然不用担心，说我这里的东西呢，到最后是有一个 agreement 的 ，private and confidential 的，所以这一个东西是不会leak出去给人，只有我和你是知道。at the end 的时候，我会跟你做一个签名，去 declare 讲这个东西是 private and confidential 的。你老公也不会知道，只有你和我知道罢了。所以我想得到你的同意，我能不能 proceed 我帮你做这个 financial health check？ 这个帮你做了之后呢，其实你是更了解你个人的财务状况的。比如说，好像我做家族传承的，说很多人呢在传承的时候都会遇到很多问题。你知道是什么问题吗？他们钱不够。要传承的时候，传承到一半钱不够，所以呢，这个为什么会有这个问题发生？是因为他们没有做好 planning， 而且他们是不知道会有这个问题发生。所以呢，今天我是来帮你做，你更了解，帮助你更了解你自己本身的这个财务，还有你的传承是应该要怎么样去做的 ，OK 吗？所以当他讲 OK 的时候呢，我们就可以 proceed。所以你看其实我们在做这个，虽然大家笑啦，你真的是很认真的去跟他讲他是很认真的听的。有时你有没有发觉presentation 你很搞笑这样子讲人家就很搞笑的这样子听的罢了。OK， 好，所以我以前进来的时候，我一个
+
