@@ -182,3 +182,7 @@ _Slide transcription: 顾问式销售模式 (each step +10%)_
 
 Production = Activity * Average Case Size * Closing Ratio
 
+Consultative selling 
+
+Step 1 Connect (Permission)
+
