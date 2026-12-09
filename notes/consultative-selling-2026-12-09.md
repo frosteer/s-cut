@@ -227,3 +227,9 @@ Tell the client the purpose to meet first, then meet and ask permission for fina
 
 Step 2 Discover
 
+![Discover problem slide](images/discover-problem.jpg)
+
+_Slide transcription:_
+They know they need to ask questions, but they don't know what to ask, where to start, or which information is important.
+他们知道需要提问，但却不知道要问什么、从哪里开始，或哪些信息才是关键。
+
