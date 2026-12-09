@@ -62,3 +62,12 @@ if you do personal direction, it will be more direct and easier because it is mo
 
 _Slide transcription: "Real Case Scenario; 37 years old, business man, full pay" (details on slide too blurry to read)_
 
+Usually people who bought more than 1 million in kl area, the mrta usually covers not enough, might only cover half.
+
+so the speaker approach sell on the loan.
+So he use amortization method to calculate the remaining loan, then he gives 4million  proposals.
+
+He find out what the client need and how he find out the need is what we going to learn today.
+
+He adds in CI because if he sick, he wants to close the business, he needs to pay back supplier to end the debt. So when sick he can exit the business, debts cancellation. Within 20 years, settle debts, then can still leave legacy
+
