@@ -127,4 +127,5 @@ First impression creates your position in the client's mind.
 - Peeople decide whether to listen before they decide whether to buy
 - your positioning determines the quality of your conversation
 - differentiate yourself from other agents
+you must live up to the position you claim
 
