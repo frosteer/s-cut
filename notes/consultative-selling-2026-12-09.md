@@ -223,3 +223,5 @@ _Slide transcription: CONNECT_
 CONNECT is not about how well you can talk. It is about how effectively you can lead a client into a meaningful financial conversation.
 Don't just start a conversation. Give the conversation a direction.
 
+Tell the client the purpose to meet first, then meet and ask permission for financial check
+
