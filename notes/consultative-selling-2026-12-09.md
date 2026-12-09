@@ -378,3 +378,26 @@ Expected Outcome: A more achievable and sustainable retirement plan with a clear
 
 所以我们只是讲你要买一个 saving 咯。有时候我们一看20年、30年的，也不是很高啊，也是解决不了。所以我们要怎么样？一个就是你要 lengthen 你的 retirement age 哦 ，OK， 本来55岁退休，不如延迟到60岁退休 ，OK， 有能力延迟到60岁退休，这是一个 solution。OK， 第二 ，increase 你的 retirement saving， 假如是你有 cash flow 的话 ，OK， 你每个月存多一个500块进去咯。OK 吗？这样子你看能不能？第三 ，invest in higher return， 有做 unit trust 的，可不可以把一部分的钱放在 unit trust？ 第四 ，review the retirement lifestyle， 你本来你想要有120千的每一年要用话费，不如把这个120千降低一点点，可能 maybe 80千一年的费用可能你吃没有这么高，也是一个 solution 嘛。最后有没有打算有 property 有 rental 的 property 有 investment 的，你看得到吗？能不能 dispose property 作为你的 retirement fund？对不对 ？OK， 假如真的是又没有 property 又没有什么 ，OK， 来，我帮你 set up saving plan， 我每5年帮你准备1桶水，这个是我很喜欢讲的。为什么？55岁 EPF 吗 ？OK， 我们就会把它算到55岁 EPF 可以顶到多少岁了吗？对吗？那个 system 顶到65岁没有钱啊，我来帮你准备65岁的一个 funding saving plan， 你就看500块能够准备到多少。这个funding到65岁，用到70岁又没有，我又再帮你准备一个70岁的，几年之后，可不可以？我们准备几桶水，这样子的话，它就慢慢可以累积到，也是一个 solution。要不要顾客去认同你的这个做法？也是要。所以呢，我们也不懂我们的建议，他是接受的，所以我们只是有这样的 recommendation。所以你们做到的 report， 你可以放去 ChatGPT。你讲每一个东西，你帮我 analyze 它的 report。OK，at the end 的时候我给你们一个 prompt，OK， 说给你那时候我教你们的时候给你们一个 prompt，and then 每一个 solution 它都会给你每一个问题它都给你3个 recommendation 给顾客应该怎样做，就是顾客可以选哦。当然肯定是有保险在里面的，肯定保险是最好的嘛，认不认同？去做反定的一些东西。来 education
 
+![Case study 3 slide](images/case-study-3-education.jpg)
+
+_Slide transcription: Case Study 3 — Lack of Education Fund_
+"I want my children to study overseas, but I haven't started planning."
+
+Client Snapshot:
+- Child's age: 8 years old
+- Target education: Overseas degree
+- Estimated total cost (in 10 years): RM1,000,000
+- Current education savings: RM100,000
+- Funding shortfall: RM900,000
+
+Financial Planning Recommendations:
+1. Start the Education Fund As Soon As Possible
+2. Increase Education Savings (if cash flow is allowed)
+3. Invest in Higher-Return Products
+4. Consider Local vs Private Education
+5. Consider Disposing of Property (if not required)
+
+Expected Outcome: A more achievable and structured education funding plan for your children.
+
+很难的 ，OK？ 你放在 saving plan is interest 这么少，所以呢，我会讲，我通常都会有这样子的 funding， 我会跟他拿聊，我把它跟 unit trust 一起去做比较的，我会 combo plan 的 ，OK？ 虽然呢赚会比较少啊，但是我是在想着是怎样帮顾客去 achieve 他的 education plan， 因为 unit trust 可以高嘛，8-9%也 OK。saving plan 是做一个 safety net， so invest in higher return，consider local versus private education。就是讲政府或者是私人consider disposing， 所以你会看到其实每一个问题它都会有超过3个的解决方法。low in family security， 不一定要只是用保险，但是假如我们今天给 recommendation 只是有一个选择，
+
