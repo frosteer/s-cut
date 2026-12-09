@@ -77,3 +77,11 @@ no mrta, family need to help you pay, or lelong
 
 Banker don't really care, 6 months by default then he ok already. But client follow us for lifetime.
 
+Note:
+
+What makes clients buy from you?
+They believe
+you understand their need
+can solve their problems
+and will be there when they need you most
+
