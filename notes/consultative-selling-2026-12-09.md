@@ -196,3 +196,11 @@ _Slide transcription: 你是否曾经遇到以下情况？_
 5. 客户不清楚今天的目的 — 聊了30-45分钟，客户还是不知道你今天到底想帮他什么。
 6. 无法取得客户的认同 — 还没开始了解客户的财务状况，客户已经开始表现出抗拒。
 
+![Four objectives of Connect slide](images/connect-four-objectives.jpg)
+
+_Slide transcription: 2. The Four Objectives of CONNECT_
+1. Build Rapport & Trust 建立关系
+2. Introduce Yourself Professionally 专业定位 (Depends — Cold Client: Required; Warm Client: Not Necessary)
+3. Explain the Purpose 说明今天的目的
+4. Obtain Permission 取得许可
+
