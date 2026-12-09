@@ -410,3 +410,22 @@ We don't rush to tell clients what to buy. We first help them understand their f
 
 而是先帮助顾客了解自己面对什么问题，再一起探讨有什么方法可以解决。所以我出去见顾客哦，我是跟他们有这个方案，我去跟他讨论的。那现在你要做这一个吗？对不对？说我有几个方案是给你的，看你要方案1、2还是3，他肯定选一个的。
 
+![Case study 4 slide](images/case-study-4-family-security.jpg)
+
+_Slide transcription: Case Study 4 — Low Family Security (Life Insurance)_
+"If something happens to me, will my family be financially secure?"
+
+Client Snapshot:
+- Age: 35
+- Family: Married, 1 child
+- Annual income: RM180,000
+- Current life coverage: RM300,000
+- Estimated coverage need: RM1,800,000
+
+Financial Planning Recommendations:
+1. Re-structure Existing Coverage — To better fulfill your current needs (e.g. life, critical illness, TPD).
+2. Increase the Coverage Amount — To close the protection gap based on your family's financial needs.
+3. Prepare Partially First and Review Annually — Build up the coverage in stages based on your affordability and changing needs.
+
+Expected Outcome: A more adequate and sustainable protection plan for your family.
+
