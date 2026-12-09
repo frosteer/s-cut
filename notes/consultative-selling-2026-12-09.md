@@ -318,3 +318,5 @@ Don't expect clients to believe your words. Let the data prove your findings.
 Don't convince through persuasion. Build confidence through evidence.
 不要靠说服来让客户接受，而是用客观数据来建立信任。
 
+讲，当然你是卖保险嘛，对吗？你一个卖水机的过来，他讲他的水机有几好，当然他肯定是讲他水机好的，对不对 ？So 我们要的就是 let the data to prove your finding。为什么你讲的是有这一个理据？因为我们背后我们有的是什么 data。OK， 我们有的是一个 data， 所以呢，不要让顾客去只是顾客很难只是相信我们的话，我们有东西要证明，我们就可以证明。所以呢，这里有一个本身的 financial report， 填完了之后呢 ，OK， 我自己本身这里呢有用一个系统 ，OK， 那个系统呢就是来帮助我去分析，可以，帮助我去做这一个分析的。OK， 来，可能在 preview 课有看过啦，有没有看过一个这样的一个系统，有吗？
+
