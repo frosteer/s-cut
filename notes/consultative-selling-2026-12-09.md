@@ -71,3 +71,7 @@ He find out what the client need and how he find out the need is what we going t
 
 He adds in CI because if he sick, he wants to close the business, he needs to pay back supplier to end the debt. So when sick he can exit the business, debts cancellation. Within 20 years, settle debts, then can still leave legacy
 
+The speaker ask when you not good, did your banker tell you you bought full or half or do you have mrta?
+
+no mrta, family need to help you pay, or lelong
+
