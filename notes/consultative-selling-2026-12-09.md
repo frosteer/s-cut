@@ -129,3 +129,17 @@ First impression creates your position in the client's mind.
 - differentiate yourself from other agents
 you must live up to the position you claim
 
+Positioning picture.
+
+![Positioning slide](images/positioning.jpg)
+
+_Slide transcription:_
+
+| Don't Position Yourself as | Position Yourself as |
+|---|---|
+| Someone selling insurance | Someone protecting financial futures |
+| Someone looking for customers | Someone looking for families to help |
+| Someone introducing products | Someone identifying financial needs |
+| Someone chasing sales | Someone building long-term relationships |
+| Someone asking clients to buy | Someone helping clients make informed decisions |
+
