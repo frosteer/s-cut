@@ -401,3 +401,12 @@ Expected Outcome: A more achievable and structured education funding plan for yo
 
 很难的 ，OK？ 你放在 saving plan is interest 这么少，所以呢，我会讲，我通常都会有这样子的 funding， 我会跟他拿聊，我把它跟 unit trust 一起去做比较的，我会 combo plan 的 ，OK？ 虽然呢赚会比较少啊，但是我是在想着是怎样帮顾客去 achieve 他的 education plan， 因为 unit trust 可以高嘛，8-9%也 OK。saving plan 是做一个 safety net， so invest in higher return，consider local versus private education。就是讲政府或者是私人consider disposing， 所以你会看到其实每一个问题它都会有超过3个的解决方法。low in family security， 不一定要只是用保险，但是假如我们今天给 recommendation 只是有一个选择，
 
+![Don't rush to sell slide](images/dont-rush-to-sell.jpg)
+
+_Slide transcription:_
+"我们不是急着告诉客户应该买什么，而是先帮助客户了解自己面对什么问题，再一起探讨有哪些方法可以解决。"
+We don't rush to tell clients what to buy. We first help them understand their financial problems, then work together to explore the strategies that can solve them.
+了解问题 Understand the Problem » 探讨策略 Explore Strategies » 制定方案 Develop a Plan
+
+而是先帮助顾客了解自己面对什么问题，再一起探讨有什么方法可以解决。所以我出去见顾客哦，我是跟他们有这个方案，我去跟他讨论的。那现在你要做这一个吗？对不对？说我有几个方案是给你的，看你要方案1、2还是3，他肯定选一个的。
+
