@@ -310,3 +310,11 @@ Don't look for customers who need insurance. Look for people who have financial 
 
 要找他买保险罢了。我没有其他东西了，因为他知道我以前就是进来就是讲保险，直接到我去做了这一个财务规划的时候 ，OK， 当然他有一个事情，他的爸爸也不在，也是没有买保险的，但是幸好没有债务，所以他们全部东西都没有什么。那个时候他的爸爸病的时候是去政府医院治疗，所以他知道原来有保险的时候他们才可以选择去私人，他有这一个，但是他就在学了我要卖他保险卖他医药卡咩？他學了有嗎？對嗎？我沒有可能賣他醫藥卡，就想冇行，OK。然之後我在慢慢去發掘的時候他又跟我講他買了屋子 ，OK， 他買了屋子，所以我就從他的屋子裡面哪裡下，就是那個 MLTA 那邊下。當我 MLTA 跟他算的時候，現在他到現在還是罵我的，每次跟他收保費。每次跟他叫他轉錢過來，他都是罵我，為什麼？他講笑罷了啦，又那麼貴，要什麼？因為1年10多千1年10多千所以每一次都要叫我給保費。我講你就是 cancel 咯，你的有什麼事情的時候，你的 loan 這裡2個 million 的馬來西亞買屋子嗎？那麼叻就去買馬來西亞屋子嗎 ？OK， 你老婆來還咯，那個10下給為什麼？因為他這個是他的需求了，所以他知道他的需求他是不會放的。我講等到你供完你的屋子了，沒有 loan 了，你不是不要surrender啦？但是你又沒有能力供完，還要欠這麼多錢。買了一件又一件，我叫他不要買因為他不是在這裡嘛所以現在又要租出去麻煩，所以就是這樣子但其實每一個人，當他有這個 financial needs 的時候，他保險後面才來。他剛開始他又沒有 loan， 所以他沒有這個 financial needs， 所以他就保險不來。所以我們要找誰是有這個 financial needs， 我們是去做什麼？幫助他們去了解他們財務的需求。OK， 好，來 ，so 因為逮到是很快，因為就是我們自己本身都知道的了。OK，so 來到 step 4 analysis。OK，so 我們是怎麼樣去做這個分析的呢 ？OK， 我們做了這個東西，我
 
+![Let the data prove slide](images/let-data-prove.jpg)
+
+_Slide transcription:_
+Don't expect clients to believe your words. Let the data prove your findings.
+不要期待客户单凭我们的话就相信，让数据来证明我们的分析。
+Don't convince through persuasion. Build confidence through evidence.
+不要靠说服来让客户接受，而是用客观数据来建立信任。
+
