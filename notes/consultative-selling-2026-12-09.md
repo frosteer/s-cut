@@ -450,3 +450,12 @@ _Slide transcription: Why is this step important? 为什么这个步骤很重要
 
 有没有给顾客去做好这一个选择？所以我的成交是很快的，10多分钟、20分钟这样就成交了，因为我之前做了很多东西的，所以我讲一讲呢，像比如说我还没去到有100% 那个好像求婚男生求婚你 feel 不到女生100% say yes 你就不要求婚了嘛，对不对？你 feel 到100% 女生 say yes 才会求婚的嘛，没有可能我觉得他会拒绝我，你还走去求婚，这么什么的嘛，加税的嘛，对吧？所以呢，都是通常求的婚呢都是 yes yes 的啦 ，yes yes 的啦。OK， 好，所以已经知道了对了 ，OK， 我说不会因为担心他 say no 你走去求婚，所以在 closing 的时候呢，我都有讲过，王牌就是我们的 commission， 就是在最后出就是这样子，就是在 closing 那边出的。所以满足顾客的期望 expectation， 所以你看很多 agent 进来，他们有 manage expectation， 所以他们就会
 
+![Meet expectations slide](images/meet-expectations.jpg)
+
+_Slide transcription:_
+满足客户的期望，才能建立客户的认同；获得客户的认同，才能提高成交的机会。
+Meet their expectations. Build their agreement. Increase your closing opportunities.
+满足期望 Meet Expectations › 建立认同 Build Agreement › 提高成交 Increase Closing Opportunities
+
+可以再找另外一个人，另外一个人给到他这样子的预算呢，他就会去找他，这是白费了我们做的功课。所以呢，我们很多时候我们要给顾客一个他自己本身的期望是怎么样，我们就要满足他先 ，OK， 然之后才能建立顾客的认同。他认同了，我的顾客的认同，我们才能提高成交的机会。说满足顾客的期望，他的 expectation。顾客他是有一把尺的啦，他对于我这样子 observe 到 ，OK， 说顾客对于我们，其实他心目中他遇到不只是一个 agent 啊 ，OK， 尤其是做生意的人，他遇到很多。做生意的人他只是看我为什么要支持你。可能看到你很勤劳，看到你很什么，所以他支持你。但是有些已经知道你什么 pattern 啊，做保险的什么 pattern， 所以我们就要满足客户的期望。OK， 好，所以最后 review， 所以在 review 里面呢，这个是最后一个 step， 会做些什么？很多人都讲 review 是什么？签了保单要做什么？还没有 deliver policy 啊？你们现在？e-policy 了是吗？挺方便哦 ，e-policy 哦。以前你知道我刚刚进来做，我不懂啊，这里应该只有我一个做。我每个 policy 我都走去包书的，我做 policy summary， 真的我包的。我以前所以我的顾客以前前1到5年啊，我都是在包书的，因为我很喜欢新书。以前我书我自己包的。我要包得漂漂亮亮，我觉得 policy 是一个很珍贵的一本书，我想要让他们珍惜，所以呢，我会包书，然后我会做 policy summary， 我会跟他们解释的。只是到e-policy 之后哦，惨哦，包不到了。没有了，懒惰了。因为我的 value 不在于包书了吗？我的 value 是在于 consultation 了吗？我给他们的一些solution了吗？所以这样 e-policy 了，但是 e-policy 我还是给那个 summary 我还是解释给他们听你的保单里面的内容是什么的。所以我觉得 review 最重要的就是什么？一个你在做 review， 你们会做 deliver policy 解释，还有做什么？拿 referral， 对不对？拿 referral，OK， so 除了拿 referral， 我是没有拿 referral 的，老实讲我是没有拿 referral 的。OK， 在 review 的时候呢，你确保顾客满
+
