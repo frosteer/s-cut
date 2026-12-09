@@ -302,3 +302,9 @@ _Slide transcription: 8 Client Life Categories — Key Pain Points & Financial N
 
 务的需求。怎样去做到财务的需求？每个人都会有，只是我们要做好这一个 financial health check， 让他们知道，其实你有这个财务需求的，我就做一个 education。你现在不觉得需要 ，is OK， 我帮你做了，你明白了，我还会 follow up 的嘛，1年、半年，有一天他会 realize 的。原来当初你跟我讲的是对的。我有一个朋友，很好的朋友，我学了
 
+![Financial needs slide](images/financial-needs-not-insurance.jpg)
+
+_Slide transcription:_
+Don't look for customers who need insurance. Look for people who have financial needs.
+不要只寻找需要保险的客户，要发现每个人背后的财务需求。
+
