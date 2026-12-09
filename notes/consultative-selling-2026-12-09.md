@@ -225,3 +225,5 @@ Don't just start a conversation. Give the conversation a direction.
 
 Tell the client the purpose to meet first, then meet and ask permission for financial check
 
+Step 2 Discover
+
