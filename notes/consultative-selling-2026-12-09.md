@@ -19,3 +19,6 @@ Mindset
 Skill Set
 Tool Set
 
+Are you selling insurance
+or are you providing financial solutions
+
