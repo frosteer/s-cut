@@ -204,3 +204,14 @@ _Slide transcription: 2. The Four Objectives of CONNECT_
 3. Explain the Purpose 说明今天的目的
 4. Obtain Permission 取得许可
 
+![Connect performance assessment slide](images/connect-assessment.jpg)
+
+_Slide transcription: CONNECT Performance Assessment_
+Score each objective: 1 = Needs improvement · 2 = Average · 3 = Good · 4 = Excellent · 5 = Outstanding
+1. Built rapport naturally and made the client comfortable — 1 2 3 4 5
+2. Introduced name, company, problem solved and professional title — 1 2 3 4 5
+3. Explained the meeting purpose clearly and set expectations — 1 2 3 4 5
+4. Asked for permission to conduct a Financial Health Check — 1 2 3 4 5
+
+Total Score: __ / 20
+
