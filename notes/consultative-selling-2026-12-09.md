@@ -233,3 +233,17 @@ _Slide transcription:_
 They know they need to ask questions, but they don't know what to ask, where to start, or which information is important.
 他们知道需要提问，但却不知道要问什么、从哪里开始，或哪些信息才是关键。
 
+![Discover client profile slide](images/discover-client-profile.jpg)
+
+_Slide transcription: FINGOALS — DISCOVER — Understand the Client 了解顾客，发现真正的财务需求_
+Centre: Client Profile 客户财务概况 — Financial Planning Discovery Profile 财务规划需求分析表
+1. Personal & Family Profile 个人与家庭概况
+2. Financial Objectives 财务目标
+3. Income & Cash Flow 收入与现金流
+4. Assets & Liabilities 资产与负债
+5. Retirement Planning 退休规划
+6. Children's Education 子女教育
+7. Investment & Wealth Planning 投资与财富规划
+8. Income Protection & Family Security 收入保障与家庭保护
+9. Estate & Legacy Planning 遗产与财富传承规划
+
