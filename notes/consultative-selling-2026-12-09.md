@@ -479,3 +479,9 @@ _Slide transcription:_
 - From Selling Products 不只是销售产品 » To Solving Financial Needs 而是帮助客户解决财务问题
 - From One-Time Sales 不只是完成一次成交 » To Long-Term Relationships 而是长期陪伴客户实现财务目标
 
+![Don't just sell insurance slide](images/dont-just-sell-insurance.jpg)
+
+_Slide transcription:_
+"不要只做一个销售保险的人，而要成为一个帮助客户看清财务方向、规划未来，并守护家庭的人。"
+Don't just sell insurance. Become the financial consultant who helps families understand, plan and protect their future.
+
