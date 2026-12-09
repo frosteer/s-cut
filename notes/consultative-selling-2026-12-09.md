@@ -165,3 +165,6 @@ _Slide transcription: 如何定位和介绍自己 — 练习 Exercise_
 I build a sample now:
 I'm Darren from Great Eastern. 我是帮家庭设立不冻结资产，做好财富传承的。一般客户介绍我是资产规划师。
 
+Note:
+Don't introduce yourself by what you sell. Introduce yourself by the problems you solve.
+
