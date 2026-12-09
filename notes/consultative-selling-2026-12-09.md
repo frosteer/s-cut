@@ -431,3 +431,9 @@ Expected Outcome: A more adequate and sustainable protection plan for your famil
 
 来拿个保险吧。OK， 所以在 recommendation 里面，我们不是给 proposal， 我们是了解了问题，我们去一起探讨策略、解决方案，跟他讨论，之后我们制定一个方案给他。OK， 所以我觉得，好像比如说他讲 education， 我现在要做，我给他一个方案，你有1000块的 budget。OK， 所以这1000块呢，我把你分成2个部分，一个部分是做 unit trust 给他 high return， 一个部分是给他做 safety net 的，就是放在我们的 saving。OK， 所以就给他看未来20年之后他的钱有多少 everything 的东西。所以我想问一下，Mr. Prosper 还是 Mickey， 你觉得我这个方案给你，你觉得怎么样？你 OK 吗？认同吗？有这样子的帮你安排的方式，你 OK 吗？我有没有 present plan 啊？我都还没的，我只是跟他讲这样子分罢了。我还没 present plan 呢。假如他说就是 OK 的话，或者是他讲不要500块500啦，我想要放多一点 unit trust， 放少一点在 saving， OK 嗎？大陸啦 ，commission 賺少咗。沒關係啦，我們都不是因為那個 product 嘛，我們是因為解決到他的問題，因為後面還有很多 needs 的嘛。education 差不多，那後面呢？我們是做長遠生意的嘛，放長線釣大魚。OK， 好 ，So， 來到 Step 6的時候，就是一個達成共識。
 
+![Step 6 slide](images/step6-mutual-agreement.jpg)
+
+_Slide transcription: Step 6 — Mutual Agreement 达成共识_
+
+公式是什么 ？Ensure client understand and agree with the proposed strategy。我讲这个东西出来，他讲 OK， 这样的方式也是很好，我们就去proceed。
+
