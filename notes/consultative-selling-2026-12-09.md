@@ -85,3 +85,13 @@ you understand their need
 can solve their problems
 and will be there when they need you most
 
+Note:
+Know your market
+where have you focused?
+Percentage:
+Door to door
+natural market
+referral market
+booth/roadshow
+other markets
+
