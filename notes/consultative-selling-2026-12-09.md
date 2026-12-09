@@ -75,3 +75,5 @@ The speaker ask when you not good, did your banker tell you you bought full or h
 
 no mrta, family need to help you pay, or lelong
 
+Banker don't really care, 6 months by default then he ok already. But client follow us for lifetime.
+
