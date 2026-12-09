@@ -58,3 +58,7 @@ when you enter business, and you want to plan for business, It will take longer 
 
 if you do personal direction, it will be more direct and easier because it is more straight forward
 
+![Real case scenario slide](images/real-case-37yo-businessman.jpg)
+
+_Slide transcription: "Real Case Scenario; 37 years old, business man, full pay" (details on slide too blurry to read)_
+
