@@ -336,3 +336,20 @@ liability 1.0就是讲还在还着的，它的 net asset 有1.0个 million 啦�
 
 的脑去算。等下我会给一个你们要用这个 system 的时候，我们会 offer 有一个 financial report， 我会在下个礼拜的时候会做一个 Zoom 教你们怎么去填。所以就是跟顾客用这个方去做去填资料，然后再就填在里面。对，这个就是我们的 instruction form， 刚才讲的 instruction form 填完了，我们就把这个 data 转移过来。最好不要 on the spot 在他面前填因为太久了人家会觉得好闷你浪费我时间在面前填也不 professional 所以有一个医生在我面前估个这个药我可以吃多少 gram 多少，哇，我只想快点走，你知道吗？你试试你没有可能在我面前估个的嘛，对吧？你等我走了，你再估个，你再告诉我我不敢再回去那个医生那边了。OK， 好，说这一个就是我们的 MBA 的一个系统，一个 report。当然next 我们要比较快4点了OK， 来到这一点，我们有了这个 report， 接下来我们就要做方案建议。你觉得我们在这里我们可以给 proposal 了没有？来，可以的话可以举手可以，就是给 plan 了。OK， 所以说觉得不可以的，不可以举手。不要这么急 ，OK， 不知道要不要给，举手。没有，OK， 也是有OK， 来到 recommendation 这里呢，好像所说的，我们要忍得住 ，OK， 为什么？因为我们给了 data， 我们来到这里方案建议的时候，我们不一定要记得所有的东西不一定是保险，他们当做保险来解决这个问题的，因为解决问题有很多 solution 的。只是我们内行人，我们知道保险是最好的一个解决方案，这个是我们懂，但是不代表顾客懂。这样我们不能把我们的东西强行放在顾客的身上，除非他是有收过保险的收益，他就知道。但是没有的话怎么样？他们肯定也是要买保险。所以呢，在这里的话，方案建议要什么？我们在客户了解问题之前呢，不要急于推销我们的解决方案，就是我们的 proposal。我们要给什么他？来。今天我们看到这个 cash flow is tight 的，来，假如是今天你看到一个顾客没有 cash flow 的话，有什么解决方案？
 
+![Case study 1 slide](images/case-study-1-cash-flow-tight.jpg)
+
+_Slide transcription: Case Study 1 — Cash Flow is Tight_
+
+Client Profile:
+- Monthly Income: RM15,000
+- Monthly Expenses: RM8,500
+- Loan Commitments: RM6,000
+- Monthly Surplus: RM500
+
+Financial Advisor's Recommendations:
+1. Cash Flow Optimisation — Review spending & remove non-essential cost. Target: Free up RM300–RM500/mth
+2. Debt Management — Review loans & consider restructuring. Target: Lower monthly debt burden
+3. Savings Strategy — Save RM500 monthly & automate it. Target: Build a consistent savings habit
+4. Emergency Fund — Build 3–6 months of living expenses. Target: Reduce reliance on borrowing
+5. Financial Protection Review — Review medical, income replacement & key risks. Target: Ensure adequate & affordable protection
+
