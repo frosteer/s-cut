@@ -353,3 +353,5 @@ Financial Advisor's Recommendations:
 4. Emergency Fund — Build 3–6 months of living expenses. Target: Reduce reliance on borrowing
 5. Financial Protection Review — Review medical, income replacement & key risks. Target: Ensure adequate & affordable protection
 
+restructure 它的 cash flow 咯 ，OK， 很好。还有吗？recruitment 也是一个方案，也是recruit 他进来赚 passive income 啊，增强他的一个东西嘛。所以你看哦，其实每一个 financial 它不一定讲你没有钱了哦，你有200块啊，就拿100块来买 saving， 因为我帮你做了什么，你都一定要给100块，对吗？其实它有很多，它可以帮他做 debt management， 他的 loan 那边是怎么样 ，OK， 然后他的 cash flow 是哪里花钱比较多 ，OK， 我们通常会建议他们去记录自己的 expenses。你知道我有一个习惯，我是记录我自己的 expenses 每一天用多少钱的，记录了多少年？我记录了8年的，8年，所以我每个月都知道自己用多少钱。我的 tax 我知道我这个可以扣多少，因为我记录的，每一次打油啊，每次什么，所以这个是一个习惯，习惯了之后你不做，你是会觉得不自在的 ，OK， 所以我们可以教我们的顾客可以用这个一个方式切入。OK， 等他们有这个 cash flow 的时候你觉得你跟他讲保险很重要，但是现在你没有这个 cash flow， 所以可能你能买的只能是买意外保单，几十块做吗？做咯，先做2先咯，对不对？100块1年，或者是200-300块1年做吗？做2先咯，给他有一个意外的保障。但是帮你调了之后假如你有多余的钱了之后你要买什么保单？这是 get for next appointment next plan 他真的是有多余钱，他不会来找你咩？我相信他会来找你因为你给他 advice。所以呢 ，cash flow 不够，剩下500块 ，OK， 我们应该要怎么样去 advise 他？来，第二，我们讲 retirement，OK， 所以今天那个人做 retirement 永远
+
