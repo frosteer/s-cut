@@ -42,3 +42,19 @@ _Slide transcription: "If your client already has all these products, what else 
 
 _"What would you do?" — Group Discussion (10 mins)_
 
+![Questions slide](images/questions-slide.jpg)
+
+_Slide transcription:_
+1) Do we actually know whether RM2 million is sufficient?
+2) Do we know whether the client's family can maintain their lifestyle if the breadwinner passes away?
+3) Do we know whether their retirement savings are sufficient?
+4) Do we know whether their children's education is financially secured?
+5) Do we know whether their assets and liabilities are properly arranged?
+
+Note:
+when do consultative selling, must have direction first, want to go for personal direction or business direction - to protect person or for business succession?
+
+when you enter business, and you want to plan for business, It will take longer time because you need to understand business structure and model, how the business make money?
+
+if you do personal direction, it will be more direct and easier because it is more straight forward
+
