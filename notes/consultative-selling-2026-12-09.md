@@ -168,3 +168,15 @@ I'm Darren from Great Eastern. 我是帮家庭设立不冻结资产，做好财�
 Note:
 Don't introduce yourself by what you sell. Introduce yourself by the problems you solve.
 
+![Consultative selling model slide](images/consultative-selling-model.jpg)
+
+_Slide transcription: 顾问式销售模式 (each step +10%)_
+1. Connect (Permission) 建立关系
+2. Discover 了解客户
+3. Diagnose 发掘需求
+4. Analyse (数据量化) 分析
+5. Recommendation 制定方案
+6. Mutual Agreement 互相认同
+7. Closing 成交
+8. Review 重新整合
+
