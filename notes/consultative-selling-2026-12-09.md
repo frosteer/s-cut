@@ -247,3 +247,13 @@ Centre: Client Profile 客户财务概况 — Financial Planning Discovery Profi
 8. Income Protection & Family Security 收入保障与家庭保护
 9. Estate & Legacy Planning 遗产与财富传承规划
 
+![NLP chunking slide](images/nlp-chunking.jpg)
+
+_Slide transcription: NLP Chunking_
+- Chunk Up — Bigger Picture (What) — 提升层次 – 看到更大的目标/意义
+- Chunk Down — Specific Details (Why) — 深入细节 – 持续提问与探索原因 (partly hidden on slide)
+- Chunk Sideway (Left) — Others Possible (Story) — 横向扩展 – 通过故事带出其他可能性
+- Chunk Sideway (Right) — Others Possible (Story) — 横向扩展 – 通过案例或故事启发更多可能性
+
+那先给大家知道一下东西呢，我们唱啊，是有学过这个可以举手吗？也不是很多教哦。OK， 没关系，我再讲，因为这个chunck up 你要给顾客看到哦，这个 big picture， 希望 inspire 到他的啊，就好像比如说我们通常问 what is that？ What is your retirement goal？ 这个就是 chunk up。为什么？因为这个没有问到很底 Q 是 why， 他只是你的 retirement goal 是怎么样的？你的 retirement 哦，你是想要去 lifestyle 啊，去 travel everything 的东西，所以这个就是 chunk up。所以这 chunk up 的东西，你是问到很多他想要的梦想，他想要完成的东西啊。所以有时你看到人讲话，他每次讲 up 的，你就知道他是 up 了咯。哦，是讲会的，讲 inspire 啊。画大饼是 up 还是 down？ 画了大饼之后问你为什么是 up 还是 down？ 啊，之后再讲了到之后再讲故事给你听啊，你这个人是啊对，所以呢，其实我们做 coaching 也是有 up down and story 的，知道吗？这个很好，我说 up down， 所以以后看到每个人这个是 up， 这个是 down。到的时候呢是什么？就是当有人问你为什么你会选择这一个啊，很 details 它 specific 的。所以你看到有人为什么 why 为什么你的业绩啊，为什么你的销售会突然间这一个月，他就在问这你的内心的原因是什么？所以我们是要问顾客这一个啊，但是我们只是问这一个的话啦，顾客会感觉到怎么样？很硬的，所以有时我们就要上回来。OK， 然之后呢，我们左右是挑 story。那是来讲，有些你们顾客有 story 的，刚好遇到这一个的，你就可以讲 story 来给他看有没有其他的 possibility。哦，可能他通过这个 story 看到哇，原来哦还有这样子的一个方式 ，OK 吗？好，来哦，说这个大概大家都懂哦。好不好就是看你上面咯。啊 ，what and how， 你要怎样去做啊？但是为什么要这样去做？为什么要这样子做？那就到了，啊，所以是一样。So NLP chunking 啊，因为我不是 NLP master， 我是 practitioner 罢了啊。在这个过程里面呢，假如我们懂得运用，我们就知道那个 conversation 就不会那么 boring。啊，
+
