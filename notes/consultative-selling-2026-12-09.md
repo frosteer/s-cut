@@ -95,3 +95,14 @@ referral market
 booth/roadshow
 other markets
 
+Note:
+Why are you focused on this market & what are the challenges if you want to boost your sales in 2027?
+
+Why I focus on this market?
+
+challenges to scale in 2027?
+
+the speaker says because he focus on consultative selling, his appointment is not that many, but his closing ratio is very high.  And he focus on natural and referral market, because he wants to make sure people around him are taken care of. He scare later they sick and he didn't service them, then not good.
+
+everyone has their own signature skill, but a true master never relies on just one.
+
