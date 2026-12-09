@@ -143,3 +143,11 @@ _Slide transcription:_
 | Someone chasing sales | Someone building long-term relationships |
 | Someone asking clients to buy | Someone helping clients make informed decisions |
 
+Formula to introduce myself
+别人称呼你的名字+公司+你帮客户解决什么问题+专业称呼
+
+![Self-introduction formula slide](images/self-intro-formula.jpg)
+
+_Slide transcription: 如何定位和介绍自己 — Formula_
+别人称呼你的名字 + 公司 + 你帮顾客解决什么问题 + 专业称呼
+
