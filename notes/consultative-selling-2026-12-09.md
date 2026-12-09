@@ -22,3 +22,23 @@ Tool Set
 Are you selling insurance
 or are you providing financial solutions
 
+Case study
+
+if you client has these policy or coverage, if you are the agent,, what would you do or sell?
+
+![Case study slide](images/case-study-portfolio.jpg)
+
+_Slide transcription: "If your client already has all these products, what else can you offer them?" — Client Insurance Portfolio Summary_
+
+| No. | Life (RM) | Critical Illness (RM) | Accidental Death (RM) | Medical (RM) | Other Coverage | Annual Premium (RM) |
+|---|---|---|---|---|---|---|
+| 1 | 80,000 | 30,000 | 30,000 | 1,320,000 | - | 5,080.00 |
+| 2 | 600,000 | 600,000 | 1,200,000 | - | - | 3,600.00 |
+| 3 | 200,000 | - | - | - | - | 3,240.00 |
+| 4 | 1,000,000 | 1,000,000 | 2,000,000 | - | - | 12,000.00 |
+| 5 | 6,000 | - | - | 5,000,000 | - | 2,760.00 |
+| 6 | 100,000 | 666,000 | - | - | - | 12,024.00 |
+| **Total** | **1,986,000** | **2,296,000** | **3,230,000** | - | - | **38,704.00** |
+
+_"What would you do?" — Group Discussion (10 mins)_
+
