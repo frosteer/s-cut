@@ -471,3 +471,11 @@ _Slide transcription: Review_
 
 那你还不熟悉这个，你要拿 referral 武功，你可以去学我们都有学过那个拿 referral current feedback form 讲去拿的，是 OK 的。但是我去研究我这一个这个你们自己要听好咯。我所讲的这个就是你 pass 给我们一起填的那一份你 scan 他 copy 给他咯，你 scan 一份咯。你 scan 一份收了，因为我们本身又收很多方。因为你的系统有了的嘛，其实。你下一次你去见他的时候，如果你有他的电话就不要记咯，因为上一次跟你的人生讲的这个东西。也可以。你要 keep filing， 而且你要的 file 又不能给他又签了 private and confidential， 但是你放在你自己的做工那个桌子上面。OK， 好，所以这个就是一个整个八步的顾问式的一个小学刚才你讲，so recommendation 的时候还没出 quotation 的。recommendation 还没，因为 recommendation 是在什么 ？recommendation 就是我要给你知道我有什么方案。这里是啊。有什么方案？你一做了 report， 你就可以给他看 recommendation 了的，因为一有 report 了，你就知道要 recommend 什么。所以你就见他了的时候，我的 recommendation 是这样子。当然，你要同一个时间我 post 那个 plan 给他是 OK 的，你做了是 OK 的所以也没问题。把你 after 了之后了解了，他知道，因为你 propose 不代表他要跟你这个学的记只要他不跟你学的记，你就不要拿出来咯。跟你学的记的时候，刚好我和你心灵相通。所以我知道你一定会选这个了等你就拿出来。那个 mutual agreement 呢？那个 mutual agreement 是什么呢？就是要给他知道，因为今天我给你很多 solution， 有3个，但是我 propose 给你的一个 solution 都要得到你的认同先的嘛，你同不同意我这样子帮你去做，去规划？还有这个时候才做 quotation 对，这个时候的时候你有那个 budget， 好像刚才讲，你 on the spot 你出那个 plan 给他，你不懂人家的 budget， 你要出对咯。人到最后他讲哇 budget 这么贵的。这么高的你要再回去再做过那个 quotation， 所以你那个 quotation 那个 budgeting 不够准所以假如是 mutual agree 了，你拿到他的 budget， 你就知道你的预算是要给他多少钱的。所以不是要去3次咯？第一次你做 fixed fine，第二次就是做到这个 mutual agreement， 做到这个 recommendation 这边，第3次才 quotation。你通常见顾客都是 face to face 比较多了。对。face to face 就去见3次，我没有了，我最后我做 Zoom 的。最后才做 Zoom。我做 Zoom 的，我是 Zoom 还有 physical， 我 fact finding 我是用 face to face 的，还有我这个给他那个 plan 是 face to face， 但是我要出 quotation 开始给他 plan， 我用 Zoom 都可以的，因为我觉得 Zoom 蛮方便的，他其实顾客都更想要你跟他做 Zoom 了，他要出来closing 用 Zoom 你 OK 了的时候可以，我跟你拿一些资料你发过来，我就 key into我们的 system and post 它 acknowledge 的嘛，所以其实现在做真的是很方便的做保险。那个 analysis part 就是你给那个 financial report 的时候是 face to face face to face 跟他解释，除非他是不能见到你的吧，我尽量是 face to face， 你看他 expression 嘛，他的老公可能他老婆有在对，或者是我们的 plan， 那如果他说要考虑还是什么过后 final 的时候才来做出。对，所以呢，好像我整个 process 里面呢，最吃时间是在于哪里呢？就是在于了解这一块罢了。其实后面这些已经是占很少%了。OK， 好 ，so 我们现在目前我看到呢，是有这2个，刚才我
 
+![Value in AI era slide](images/value-in-ai-era.jpg)
+
+_Slide transcription:_
+"If clients can easily compare insurance products, search for financial information online and use AI to understand their needs, what value can we still bring to them?"
+- From Product Knowledge 不只是了解产品 » To Financial Planning 更要懂得整体财务规划
+- From Selling Products 不只是销售产品 » To Solving Financial Needs 而是帮助客户解决财务问题
+- From One-Time Sales 不只是完成一次成交 » To Long-Term Relationships 而是长期陪伴客户实现财务目标
+
