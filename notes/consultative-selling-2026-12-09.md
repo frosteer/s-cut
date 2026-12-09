@@ -355,3 +355,26 @@ Financial Advisor's Recommendations:
 
 restructure 它的 cash flow 咯 ，OK， 很好。还有吗？recruitment 也是一个方案，也是recruit 他进来赚 passive income 啊，增强他的一个东西嘛。所以你看哦，其实每一个 financial 它不一定讲你没有钱了哦，你有200块啊，就拿100块来买 saving， 因为我帮你做了什么，你都一定要给100块，对吗？其实它有很多，它可以帮他做 debt management， 他的 loan 那边是怎么样 ，OK， 然后他的 cash flow 是哪里花钱比较多 ，OK， 我们通常会建议他们去记录自己的 expenses。你知道我有一个习惯，我是记录我自己的 expenses 每一天用多少钱的，记录了多少年？我记录了8年的，8年，所以我每个月都知道自己用多少钱。我的 tax 我知道我这个可以扣多少，因为我记录的，每一次打油啊，每次什么，所以这个是一个习惯，习惯了之后你不做，你是会觉得不自在的 ，OK， 所以我们可以教我们的顾客可以用这个一个方式切入。OK， 等他们有这个 cash flow 的时候你觉得你跟他讲保险很重要，但是现在你没有这个 cash flow， 所以可能你能买的只能是买意外保单，几十块做吗？做咯，先做2先咯，对不对？100块1年，或者是200-300块1年做吗？做2先咯，给他有一个意外的保障。但是帮你调了之后假如你有多余的钱了之后你要买什么保单？这是 get for next appointment next plan 他真的是有多余钱，他不会来找你咩？我相信他会来找你因为你给他 advice。所以呢 ，cash flow 不够，剩下500块 ，OK， 我们应该要怎么样去 advise 他？来，第二，我们讲 retirement，OK， 所以今天那个人做 retirement 永远
 
+![Case study 2 slide](images/case-study-2-retirement.jpg)
+
+_Slide transcription: Case Study 2 — Lack of Retirement Fund_
+"I want to retire at 60, but I'm not sure I have enough money."
+
+Client Snapshot:
+- Current Age: 40
+- Target Retirement Age: 60
+- Current Retirement Savings: RM300,000
+- Estimated Amount Needed: RM2,400,000
+- Funding Shortfall: RM2,100,000
+
+Financial Planning Recommendations:
+1. Lengthen the Retirement Age
+2. Increase Retirement Savings (if cash flow is allowed)
+3. Invest in Higher-Return Products (e.g. unit trust, equities, etc.)
+4. Review the Retirement Lifestyle (e.g. target expenses, desired lifestyle)
+5. Consider Disposing of Property (if not required)
+
+Expected Outcome: A more achievable and sustainable retirement plan with a clear target.
+
+所以我们只是讲你要买一个 saving 咯。有时候我们一看20年、30年的，也不是很高啊，也是解决不了。所以我们要怎么样？一个就是你要 lengthen 你的 retirement age 哦 ，OK， 本来55岁退休，不如延迟到60岁退休 ，OK， 有能力延迟到60岁退休，这是一个 solution。OK， 第二 ，increase 你的 retirement saving， 假如是你有 cash flow 的话 ，OK， 你每个月存多一个500块进去咯。OK 吗？这样子你看能不能？第三 ，invest in higher return， 有做 unit trust 的，可不可以把一部分的钱放在 unit trust？ 第四 ，review the retirement lifestyle， 你本来你想要有120千的每一年要用话费，不如把这个120千降低一点点，可能 maybe 80千一年的费用可能你吃没有这么高，也是一个 solution 嘛。最后有没有打算有 property 有 rental 的 property 有 investment 的，你看得到吗？能不能 dispose property 作为你的 retirement fund？对不对 ？OK， 假如真的是又没有 property 又没有什么 ，OK， 来，我帮你 set up saving plan， 我每5年帮你准备1桶水，这个是我很喜欢讲的。为什么？55岁 EPF 吗 ？OK， 我们就会把它算到55岁 EPF 可以顶到多少岁了吗？对吗？那个 system 顶到65岁没有钱啊，我来帮你准备65岁的一个 funding saving plan， 你就看500块能够准备到多少。这个funding到65岁，用到70岁又没有，我又再帮你准备一个70岁的，几年之后，可不可以？我们准备几桶水，这样子的话，它就慢慢可以累积到，也是一个 solution。要不要顾客去认同你的这个做法？也是要。所以呢，我们也不懂我们的建议，他是接受的，所以我们只是有这样的 recommendation。所以你们做到的 report， 你可以放去 ChatGPT。你讲每一个东西，你帮我 analyze 它的 report。OK，at the end 的时候我给你们一个 prompt，OK， 说给你那时候我教你们的时候给你们一个 prompt，and then 每一个 solution 它都会给你每一个问题它都给你3个 recommendation 给顾客应该怎样做，就是顾客可以选哦。当然肯定是有保险在里面的，肯定保险是最好的嘛，认不认同？去做反定的一些东西。来 education
+
