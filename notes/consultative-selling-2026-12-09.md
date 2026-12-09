@@ -180,3 +180,5 @@ _Slide transcription: 顾问式销售模式 (each step +10%)_
 7. Closing 成交
 8. Review 重新整合
 
+Production = Activity * Average Case Size * Closing Ratio
+
