@@ -285,3 +285,18 @@ retirement。来讲一下 retirement， 我们主要要问什么？刚才 Mickey
 
 这个很重要，因为通常有了这个，你都知道7七8八了的，顾客需要些什么东西，明白吗？所以我这个就不多讲，我就过回去这里。OK， 刚才那个是 discover， 现在我们 discover 了之后，我们就要去 diagnose。为什么？我们不会在顾客面前就直接讲你有什么问题，不能，因为在这个情况之下，我们没有 data 去 support。就算你讲了，也不要讲太多。你讲 OK， 今天很好了，我们已经做到这里了，说我已经知道你的一些你的对未来的那个财务的要求是怎么样。等我回去做一些分析，我再约你一个时间，再给你看那个报告，好不好？你就可以做什么 ？Next appointment， 这样你就不用担心我下个礼拜要找谁了对吗？你已经有 physical appointment，but depends on 你自己本身能够有多快给他within 1个礼拜 is OK depends on 你啦，2个礼拜都 is OK 的，因为有时你需要时间就太多 ，OK， 有时医生排你的 appointment 都排1-2个月的嘛。但是你赶休你就不要排这么久赶休的话，我1个礼拜就快点做给他，对吗？不要今天做，然后明天我就约你OK， 最好3天为什么？因为你太快了，太快的时候，顾客会看到是什么？你这么快就做好，这么容易去做了没？我们不要给顾客看到我们做这个工作是很难的，有时候要挖样一下的，挖样3天我这个东西我大概需要3天，我3天之后再跟你make appointment，我再给你看那个报告，好不好？再跟他make appointment，所以3天之后你就自然会有 appointment。说回到来之后 ，diagnose 发掘需求。刚才我就讲，其实你相信每一个人都是有对财务规划有需求的嘛？只有什么人没有？就是死了的人呢，他没有财务需求。所以他的财务需求就是分为这8类型。当
 
+![8 client life categories slide](images/8-client-life-categories.jpg)
+
+_Slide transcription: 8 Client Life Categories — Key Pain Points & Financial Needs_
+
+| Category | Pain Point | Key Financial Needs |
+|---|---|---|
+| Young & Single | Unstable cash flow, like to spend | Protection, Wealth Growth, Savings |
+| Old & Single | No one to rely on, need people to take care | Enough Savings, Critical Illness / Long-Term Care, Estate Planning |
+| Newly Married | High financial commitment (e.g. housing, living expenses) | Family Protection, Baby Planning, Education Plan |
+| Family with Minor Child | High responsibility for family and children | Family Protection, Debt Cancellation, Education Plan, Retirement Plan |
+| Family with Adult Child | Still supporting child(ren), high financial commitment and time pressure | Family Protection, Estate Planning, Legacy Planning |
+| Senior Citizen | Need to manage and transfer wealth, and rising healthcare cost | Healthcare Plan, Wealth Transfer, Legacy Planning |
+| Entrepreneur | Business risk and continuity (if something happens to me) | Business Continuity, Family Protection, Wealth Growth |
+| Single Parent with Minor Child | Worry that after my death, no one will take care of my child | Family Security, Illness Protection, Education Plan, Estate Planning |
+
