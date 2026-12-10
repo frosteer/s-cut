@@ -219,3 +219,5 @@ OK， 这个是 fixed value， 你买了一个 live， 上头需要 fix 吗？�
 
 OK， so framework 是怎样的 ？Understand, estimate value, identify。这个我不会讲太多，这个因为我们时间有限，我不会讲的太多，我会解释。这个 next one 我要讲。OK， 所以多些我讲的东西就是
 
+然后 SPPF 我们讲了嘛，对不对？下一个我要讲的就是 P， 3个 P， 一个 C， 一个 S 嘛，这个是什么？ prepare， 你要准备先，然后你要 predict， 然后你要 plan， 然后你要 communicate， 然后你要 analyze， 然后最尾 solution。 这个什么意思呢？如果今天你有一个对象，一个顾客，你打算去 approach 他，你首先这是要准备拿到 information 先的。这样，如果你要 information， 第二东西你只要去了解他的生意。你去 SSM 拿的时候，你在 SSM 里面你看到什么东西 ？So 你有了 SSM， 下一个东西你就要 predict 了嘛，对不对？ 你现在有了 SSM， 然后你要 review 了嘛，对不对？所以你要想一下这个人哦，他股东几多岁，他的 director 几多岁，股权是怎样的，所以你要大概了解他整个生意的模式。然后过后你就想一下，我应该 propose 他几多钱？我要 plan 他什么 structure？ 我要用 buy sell， 我要用 shareholder agreement， 我要用公司章程，这我要想一下先。 OK， 所以我要用什么的 plan， 然后过后呢，我要准备好了，我要讲法讲。今天那个谁有讲的吗？小波有讲的吗？听，聆听。对，现在我们讲就是，昨天我们今天早上我们看见了吗？对不对？现在我们是要 execute 了吗？我们要走吗？所以 execute 了过后呢，你们就拿。 Case study 1， 有吗 ？Case study 1。
+
