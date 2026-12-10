@@ -68,3 +68,88 @@ and that's where it actually touches, right? You depend on the success to get mo
 
 Baik, 各位，你们觉得棒还是不棒？有学到新知识吗？有哈。各位学得会吗？学得会吗？慢慢来，慢慢听，慢慢就来会了啊。Alright， 各位，我们before that 我们take a good photo 先，因为等下我们就走了啊。跟我们take a good photo 之后，我们给一些 assignment 来玩玩看好不好？因为你们听了整天的课程嘛，对不对？来，我们来 take a good photo 来，你帮忙拍。来，后面的站起来了，后面的翻牌站起来啊。还记得你这样，好，你这样，对的，对的，看不清了。都没有人了。来，虽然看不到大家能量存在的照片有能量的各位，来，坐着。各位来。企业传承规划。你的课程叫什么？企业传承规划。来，企业传承规划001哦，yes 啊，给1几了，你很多长啊。OK， 010啊。OK， 企业传承规划哦耶，这样 OK。企业传承规划，耶。Alright， 各位讲到个掌声。Alright， 可是我们呢，现在大概是12点半，过后我们吃东西1个小时，这样我们就回来啦，早回来早学早下课。可是 before 呢，我们给你们一些 assignment， 给你们边吃边想，消化比较快啊。OK 啊，所以我们给你们一个 case study， 所以你们去思考看。OK， 所以我们再等一起 pass 给你们。你们这边呢，应该是有大概有6组的嘞，所以如果你们6组一起吃饭，有这个缘分，这辈子好像只有1次罢了哈。你们看看可不可以6组一组这样吃饭来谈这个 case study 啊，不容易各位，这辈子可能遇到1次罢了啊。一起啊 ，OK。这个叫 Victoria。OK， 这组叫 Victoria 的 case study， 整个 Rachel 进这组，2组叫 Rachel， 没有，你们全部一样的。其实半1个小时可以，1个小时可以搞定，拖到2个小时开始。后面还没完。Daniel 第3组 Daniel。应该正好搞定了。1连讲，好。有人不够拍照，有人不够拍照。Victoria 没有1张 ，Victoria 的 ，Victoria 够拍照的，谁没有？OK， 我们还有一个 management report。OK， 过后要做我的这个。好，所以有时候呢，我们做企业传承的时候，我们没有看过，在这一个公司里面，如果发现了问题是怎样解决的。所以今天呢，我们有6组人，这6组人是不同样的股东。当这个股东在开会的时候，有一个股东去世的时候，有规划就有方向，没有规划就没有方向，是一个乱子。所以我要讲的就是人性的东西，就是讲你们手头上有你们的 character， 你们的剧本，你们是投入在什么的角色，你们要什么东西。你们是比如说 Victoria 是 founder， 这样 founder 的想法是什么东西 ？OK， Daniel 可能是 operating 的，他又想法是什么东西 ？Emily 的老公去世了，所以今天他就去公司里面说，今天我要 meeting， 所以怎样来做决定？所以你会看到，第一个就是你的 character。第二呢，就是你目前公司的状况，可以讲。所以这一个环节呢，就是让你们去思考一下，如果你是当事人，你要对接不同样的股东，你们要怎样做决定？你们要怎样做决定？你们是当事人，全部你们的那个像做戏样子啊，你现在扮演的角色。OK， 你要演示，你要投入进去这个角色里面，然后你们要做决定，然后到时候我会 call EGM，Emergency General Meeting。今天我们有6位股东出来谈，我们将解决这一个问题，好不好？所以有时候呢 ，rather than 我们在讲，不如和我们去体验一下。什么决定是做得到，什么决定是做不到的？你们会从这一个环节里面，你们会明白为什么一个传承计划是那么的重要，好不好？这样子的话，你们会了解，因为为什么呢？我们首先要明白这一个的规划，首先要从内以了解先 ，OK， 然后从外怎样解决这个问题，好不好？所以你们手头上有那个了，你们是同队的，你们可以讨论。然后同学我讲的，我们需要代表，每一个组的代表，就是讲，等一下他发现他讲了意见，因为什么？一组里面有10个人，10个人都讲，我讲不完了呀。OK， 这样每一个组人，当我们给他那个意见的时候呢，我们最多给他个5分钟，最多5分钟，你发表你的意见。你觉得要怎样？这样的东西，所以6组人，我们可以选择你们的代表吗？来，选组长来，拿手起来，来，手起来，来，手这样起来，每个手起来，每个手起来，手起来，来，说你们组上你觉得最像组长的样子来好，来，我们来这一线，第一组人的组长是谁？好，来，我们第一组人的组长，好。新手就会新手。因为这是那个代表，这是代表那个股东。OK， 第二组人是谁呢？第二组谁 ？Rachel。第三组 Jasper。第四组Steven。OK， 第五组 Andy。第六组 Eunice。好，首先我们看一下哈 ，Victoria 有38%的股权 ，OK，Emily 有20%，Emily 是第几组的 ？Emily 是第4组哈 ，OK。Rachel 哪里？第3组，15%。Group 3 Rachel 是 Group 2 15% Rachel Jasper 第3组啊 Jasper 是 for Daniel 啊 Daniel 是有 15% 第4组 Marcus 1、2、3、4，等下我再来多一次啊，乱聊聊。好，第一组 Victoria 是哪里 ？OK， 第一组是 Victoria。Emily 是哪里边 ？Emily 是第4的。Rachel 第2。Daniel。第3，然后 Marcus 是第5 ，Michelle 第6啊。好，这是这样的决定，你们吃饭，然后有时间就讲一下，再不是的话呢，就提早15分钟回来。再讨论，这保险。OK，so 等一下回来的时候呢，我会给足够时间，让你们再去讨论。before 回来的时候，当我们 before 讨论的时候呢，我有带实战的人 ，so Sue Boy 就是有实战的人，他怎样做这个Keyman Insurance 的，那位就是 Sue Boy。OK，so one of the 有。这个 leader 他是有经验，然后他做蛮多 keyman 的，所以我们就问一下他整个过程是怎样的。After 他过后呢，我们就做这个 activity AGM， 我们将做决定。你会发觉到很多东西是没答案。OK， 首先你们问我多周是我会问这样子，在你的 management report 里面，什么你是看得到的？什么你是看不到的？打个比方，如果今天我看得到是公司交钱，对不对？你看不到那钱从哪里来，然后你不知道其他的 extra 的钱从哪里来，你看不到的，所以你要注意这东西，好不好？好，中午我们去吃东西，现在几点哈
 
+### Case Study Handouts
+
+![Handout 02 — Management Report](images/02_20261210_044059.jpg)
+
+<details><summary>Transcription — Management Report / 管理报告 (GLP Global Training Scenario / 培训模拟资料)</summary>
+
+**Creative Horizon Sdn. Bhd.** — Fictional names and training assumptions / 虚构名称与培训假设
+
+**Shareholdings / 股权结构**
+
+| Shareholder / 股东 | Holding / 持股比例 |
+|---|---|
+| Victoria | 30% |
+| Adrian (deceased / 已故) | 20% |
+| Rachel | 15% |
+| Daniel | 15% |
+| Marcus (Investor / 投资股东) | 15% |
+| Michelle (ESOP / 员工股东) | 5% |
+| Total / 合计 | 100% |
+
+Emily is Adrian's wife. The table shows assumed holdings before his death. / Emily 是 Adrian 的太太。上表为假设其去世前的持股情况。
+
+**Cash Position / 现金状况**
+
+| Item / 项目 | RM |
+|---|---|
+| Cash at Bank / 银行存款 | 450,000 |
+| Trade Receivables / 应收账款 | 380,000 |
+
+Most customers pay within 60–90 days. / 多数客户在 60 至 90 天内付款。
+
+**Monthly Commitments / 每月固定支出**
+
+| Item / 项目 | RM |
+|---|---|
+| Payroll / 员工薪资 | 150,000 |
+| Office Rental / 办公室租金 | 20,000 |
+| EPF & SOCSO / 公积金及社险 | 22,000 |
+| Software & Marketing / 软件及市场推广 | 28,000 |
+| Operating Expenses / 营运费用 | 40,000 |
+| Total / 合计 | 260,000 |
+
+**Major Contract & Campaign / 重大合约与宣传项目**
+
+Recently signed: a three-year contract with Malaysia Airlines, total contract value RM2,000,000. / 最近签订：与马来西亚航空签订三年合约，合约总值 RM2,000,000。
+
+| Committed Costs / 已承诺支出 | RM |
+|---|---|
+| Production Deposit / 制作订金 | 180,000 |
+| Talent Fees / 演出及制作人才费用 | 120,000 |
+| Equipment Rental / 设备租赁 | 80,000 |
+| Total / 合计 | 380,000 |
+
+**Approved Expansion / 已批准的扩展计划**
+
+Johor office budget / 柔佛办公室预算：RM500,000
+
+</details>
+
+![Handout 03 — Secret Role Card: Marcus](images/03_20261210_044109.jpg)
+
+<details><summary>Transcription — Secret Role Card / 私密角色卡: Marcus</summary>
+
+**Marcus** — Investor-shareholder; 15% shareholder / 投资股东；持股 15%
+Fictional training role / 虚构培训角色
+Private: share only with your role partner. Reveal your concerns through conversation. / 保密：只与同角色搭档阅读。请通过对话逐步表达你的顾虑。
+
+**Your private position / 你的内心立场**
+
+1. I invested because I believed in the company's growth. The airline contract is encouraging, but this dispute makes me question how the company is governed. / 我投资是因为看好公司的成长。航空合约令人鼓舞，但这场争议让我开始质疑公司的治理安排。
+2. I want Adrian's registered holding and Victoria's claim clarified. I do not want new money invested into unresolved ownership uncertainty. / 我希望厘清 Adrian 的登记持股及 Victoria 的主张。我不想在股权仍不明确的情况下投入新资金。
+3. I may consider additional investment, but I have not promised any amount. First show me the cash needs, timing and intended use of funds. / 我可以考虑追加投资，但尚未承诺任何金额。请先让我看到资金需求、时间安排和用途。
+4. If I provide new capital, I may seek additional shares or more involvement in major decisions. Those would be negotiated conditions, not rights I already have. / 如果我投入新资本，我可能要求更多股份，或更多参与重大决策。这些是需要协商的条件，并非我已经拥有的权利。
+5. I want the group to separate money for a share purchase, money for operations and money for expansion. I question whether Johor should proceed now. / 我希望大家把购股资金、营运资金和扩展资金分开讨论。我质疑现在是否适合推进柔佛计划。
+
+**A question you may ask / 你可以提出的问题**
+
+What exactly would my new money fund, and what would I receive in return? / 我投入的新资金究竟用来做什么，而我会获得什么作为回报？
+
+Play the role; do not invent amounts, rights or documents. If a fact is missing, say it needs confirmation. / 请按角色设定参与，不要自行编造金额、权利或文件。资料不足时，请说明需要核实。
+
+One participant plays this role. / 此角色由一位参与者扮演。
+
+</details>
+
