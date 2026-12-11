@@ -33,15 +33,15 @@
 - Don't work alone. Work with lawyers, accountants, tax advisors, trustees and M&A specialists.
 - **GLP Global Family Office:** "One Family, One Company, One Direction". It assists existing advisors and doesn't replace them.
 
-## 4. M&A & Valuation (Julius & Ivan, Nihon M&A Center)
+## 4. M&A & Valuation (Julius Low & Ivan Choo, Nihon M&A Center)
 
-**Company:** Japanese, listed on TSE main market, 35 years, 11,000+ deals. In Malaysia since 2021 (KL Sentral), 20+ deals. Focus: companies with **RM10M–300M revenue**, **PAT ≥ RM1M**.
+**Company:** Japanese, listed on TSE main market, 35 years, 11,000+ deals. In Malaysia since 2021 (KL Sentral), 20+ deals. Focus: companies with **RM10M–300M revenue**, **PAT ideally ~RM1.5M (slide; ≥ RM1M mentioned verbally), consistently profitable over the past 3 years**. Best candidates: owners facing retirement/succession issues or considering IPO.
 
 **Owner's 4 succession options:**
-1. Pass to family.
-2. Management buyout (usually at a big discount).
-3. Close down (a waste).
-4. **Sell to a 3rd party (M&A)**: a stronger strategic buyer.
+1. Pass to family (children often build careers overseas and don't want to take over).
+2. Management buyout (usually at a big discount; management rarely has the capital, banks want security).
+3. Close down (only break-up value recovered; goodwill and jobs lost).
+4. **Sell to a 3rd party (M&A)**: a stronger strategic buyer. The only route that works for both sides. *"Selling is not giving up. It is growing with a bigger partner."*
 
 | | Organic growth | IPO | M&A |
 |---|---|---|---|
@@ -58,16 +58,16 @@
 
 **Valuation methods:**
 - **NAV** = assets − liabilities. This is the minimum value.
-- **PE multiple** = PAT × multiple. **~7× is a common standard (6–8× fair range).** Example: Boat Noodle PAT ~RM3M × 7 ≈ RM21M.
+- **PE multiple** = PAT × multiple. **~7× is a common standard (6–8× fair range).** Example (SSM, FYE 2024): Boat Noodle revenue RM66.6M, PAT RM2,995,105 × 7 ≈ **RM20.97M**. Company info via Experian / SSM e-Info (~RM25 per report; Nihon can pull it free for GLP members).
 - **DCF** = future cash flow. Rarely used for SMEs.
-- **Higher multiples:** healthcare, IT, food, pharmacy, education. **Lower:** declining industries (e.g. telco).
+- **Industry M&A curve:** growth → M&A increase → peak → big-corp mergers → downtrend. **Seller advantage (high valuation):** healthcare, IT software, staffing, cold chain, food, pharmacy, education. **Buyer advantage (low valuation):** commercial logistics, manufacturing, supermarket, hotel, bank, telecom, cement.
 - **Qualitative factors:** customer concentration (one customer = risky) and "one-man show" owners (hard to sell). A good company runs without the boss.
 - **Valuation depends on the buyer** (water in a desert): a motivated buyer pays more.
 
-**Process & fees:** meet client → NDA → **free valuation** → appointment → matching (1–5 years; usually about 1 year).
+**Process & fees:** conversation (introducer) → consultation (introducer + Nihon) → NDA → preliminary valuation → advisory agreement → info memo & investor list. **Prep 1–3 months · Matching 1–12 months · Negotiation 3–9 months** (top-management meeting → LOI/MOU with exclusivity → due diligence → definitive agreement → post-merger integration).
 - RM30k initial fee (flexible).
 - **Success fee: 5% of deal (minimum RM1M).**
-- **Introducer gets 20% of the success fee.** Example: RM70M deal → RM3.5M fee → **RM700k to introducer**.
+- **Introducer gets 20% of the success fee.** Example: RM70M deal → RM3.5M fee → **RM700k to introducer**; minimum fee RM1M → **RM200k to introducer**.
 - A profit-sharing agreement can be signed upfront. No success means no fee.
 
 **Link to insurance:** a company's value helps size the policy. "Your company is worth RM20M, so protect RM20M."
