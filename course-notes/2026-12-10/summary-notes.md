@@ -30,6 +30,9 @@
 
 ## 3. Resource Integration (资源整合)
 
+*Flipchart: a business's value grows over the years through **Continuity → Expansion → Succession**, and **value = insurance** (the cover should track the company's value).*
+
+
 - Don't work alone. Work with lawyers, accountants, tax advisors, trustees and M&A specialists.
 - **GLP Global Family Office:** "One Family, One Company, One Direction". It assists existing advisors and doesn't replace them.
 
@@ -127,6 +130,7 @@
 **Structure (documents):**
 - **Buy-sell agreement:** price and payment for shares. Uses a trustee with Power of Attorney to sign share transfers.
 - **Shareholder agreement:** broader. Covers buy-sell plus instalments, management, dividends, and use of insurance proceeds (ownership and control).
+- *Flipchart: nested circles. Inner = **Buy-Sell Agreement + POA**, middle = **Shareholder Agreement + POA**, outer = **Constitution (75%)**.*
 - **Constitution (章程):** turns the agreement into the company's "DNA". It binds future shareholders, and changing it needs 75%.
 - *A business is about two things: **who owns it** and **who controls it**.*
 
@@ -135,7 +139,17 @@
 
 **Plan:**
 - Funding options are cash reserve, bank loan, selling assets, family or investor money, and **insurance**.
-- **A good funding solution needs 5 criteria:** certainty, liquidity, leverage, flexibility and continuity. Only **insurance** meets all 5.
+- **A good funding solution needs 5 criteria:** certainty, liquidity, financial leverage, flexibility and business continuity. Only **insurance** meets all 5. *"The objective is not simply funding. The objective is business continuity."*
+
+  | | Cash | Bank | Assets | Family | Insurance |
+  |---|---|---|---|---|---|
+  | Certainty | ◐ | ○ | ○ | ○ | ● |
+  | Liquidity | ● | ○ | ◐ | ○ | ● |
+  | Financial Leverage | ○ | ● | ○ | ○ | ● |
+  | Flexibility | ● | ◐ | ○ | ◐ | ● |
+  | Business Continuity | ◐ | ◐ | ○ | ○ | ● |
+
+  ***"Insurance is not the succession plan. Insurance funds the succession plan."***
   - **Certainty:** a fixed payout.
   - **Liquidity:** cash value can be withdrawn in about 14 days.
   - **Leverage:** small premium for a big sum assured.
@@ -150,6 +164,25 @@
 - **Tag-along:** if the founder sells, minority shareholders can sell with him.
 - **Drag-along:** if the founder sells, he can make everyone sell.
 - **Call option:** the right to buy back shares, e.g. from an investor.
+
+### The Business Succession Framework (slide)
+
+Understanding → Estimating Value → Identifying Risks → Calculating Requirement → Choosing Solution → Protecting Business.
+*"Great advisers don't start with products. They start with business problems."*
+
+### GLP Consultation Process Flow (how to work with GLP)
+
+1. **Consultation referral:** 1-hour consultation, **RM500** for a member's client or **RM1,500** for a non-member's client.
+2. Payment & appointment.
+3. **Joint consultation** (GLP consultant + advisor + client): identify risks, needs and solutions.
+4. Confirmation of engagement: structure, scope of legal documents, quotation.
+5. **Funding process:** the advisor sizes the requirement and submits the Key Man application.
+6. **Insurance approval.** If declined, review alternative funding or revise the structure.
+7. Client pays legal documentation fees.
+8. Legal documents signed and implemented, with insurance confirmed in force.
+9. **Advisor referral reward: 10%** (subject to eligible fees received and compliance).
+
+Roles: GLP = planning & legal · Advisor = funding & insurance · Client = decision & implementation.
 
 ### PPPCAS: Prepare, Predict, Plan, Communicate, Analyze, Solution (before and during the meeting)
 
@@ -191,3 +224,13 @@
 6. **Estimate, give a range, start affordable, review every 3–5 years.**
 7. **Ask more, talk less.** Bring in the lawyer when needed. Integrate resources.
 8. **Learn → Practice → Apply → Debrief → Repeat.**
+
+## Appendix: GLP Programme Offer (from slides)
+
+- **Package:**
+  - 2-day offline big-case workshop (RM5,000)
+  - SSM review + opportunity search (RM2,000)
+  - Student WhatsApp community (RM2,000)
+  - Joint field at student rate, RM500/session instead of RM1,500 (RM3,000+)
+  - GLP Advisor membership (RM3,000)
+- **Total value RM15,000; join-today price RM3,000.**
