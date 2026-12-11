@@ -194,7 +194,7 @@ When a client asks "What do you do?" — how do you introduce yourself? This is 
 
 ![Four objectives of Connect slide](images/connect-four-objectives.jpg)
 
-*Slide: The Four Objectives of CONNECT*
+*Slide: 2. The Four Objectives of CONNECT*
 1. Build Rapport & Trust 建立关系
 2. Introduce Yourself Professionally 专业定位 (Depends — Cold client: Required; Warm client: Not necessary)
 3. Explain the Purpose 说明今天的目的
@@ -262,10 +262,10 @@ Centre: Client Profile 客户财务概况 — Financial Planning Discovery Profi
 ![NLP chunking slide](images/nlp-chunking.jpg)
 
 *Slide: NLP Chunking*
-- **Chunk Up** — Bigger Picture (What) — 提升层次，看到更大的目标/意义
-- **Chunk Down** — Specific Details (Why) — 深入细节，持续提问与探索原因 (partly hidden on slide)
-- **Chunk Sideways (Left)** — Other Possibilities (Story) — 横向扩展，通过故事带出其他可能性
-- **Chunk Sideways (Right)** — Other Possibilities (Story) — 横向扩展，通过案例或故事启发更多可能性
+- **Chunk Up** — Bigger Picture (What) — 提升层次 – 看到更大的目标/意义
+- **Chunk Down** — Specific Details (Why) — 深入细节 – 持续提问与探索原因 (partly hidden on slide)
+- **Chunk Sideway (Left)** — Others Possible (Story) — 横向扩展 – 通过故事带出其他可能性
+- **Chunk Sideway (Right)** — Others Possible (Story) — 横向扩展 – 通过案例或故事启发更多可能性
 
 先给大家了解一下，我们上课有学过这个的可以举手吗？不是很多。没关系，我再讲。
 
